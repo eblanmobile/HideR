@@ -1,0 +1,54 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical">
+	<LinearLayout
+		android:id="@+id/linear1"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:background="#1A237E"
+		android:orientation="vertical">
+		<TextView
+			android:id="@+id/textview1"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:padding="8dp"
+			android:background="#3F51B5"
+			android:gravity="center_horizontal|center_vertical"
+			android:text="Восстановить доступ"
+			android:textSize="20sp"
+			android:textColor="#FFFFFF"
+			android:layout_gravity="center_horizontal|center_vertical" />
+		<TextView
+			android:id="@+id/textview2"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:padding="8dp"
+			android:gravity="center_horizontal|center_vertical"
+			android:text="вводить Почта адрес\nДля восстановить"
+			android:textSize="20sp"
+			android:textColor="#FFFFFF" />
+		<EditText
+			android:id="@+id/edittext2"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:padding="8dp"
+			android:gravity="center_horizontal|center_vertical"
+			android:textSize="20sp"
+			android:textColor="#FFFFFF"
+			android:textColorHint="#607D8B"
+			android:layout_gravity="center_horizontal|center_vertical" />
+		<Button
+			android:id="@+id/button1"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:padding="8dp"
+			android:background="#FF5722"
+			android:text="Восстанавливает"
+			android:textSize="20sp"
+			android:textColor="#000000" />
+	</LinearLayout>
+</LinearLayout>

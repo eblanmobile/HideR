@@ -1,0 +1,255 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical">
+	<LinearLayout
+		android:id="@+id/linear1"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:background="#111133"
+		android:orientation="vertical">
+		<LinearLayout
+			android:id="@+id/linear8"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:orientation="vertical">
+			<HorizontalScrollView
+				android:id="@+id/hscroll1"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content">
+				<LinearLayout
+					android:id="@+id/linear2"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview1"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:padding="8dp"
+						android:text="HideR"
+						android:textSize="20sp"
+						android:textStyle="bold"
+						android:textColor="#FFFFFF" />
+					<TextView
+						android:id="@+id/textview4"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:padding="4dp"
+						android:text="примечания"
+						android:textSize="12sp"
+						android:textColor="#FFFFFF" />
+					<TextView
+						android:id="@+id/textview3"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:padding="4dp"
+						android:text="Настраивать"
+						android:textSize="12sp"
+						android:textColor="#FFFFFF" />
+					<TextView
+						android:id="@+id/textview2"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:padding="4dp"
+						android:text="👑 premium"
+						android:textSize="12sp"
+						android:textColor="#FFEB3B" />
+				</LinearLayout>
+			</HorizontalScrollView>
+			<TextView
+				android:id="@+id/textview9"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:padding="8dp"
+				android:background="#FF5722"
+				android:text="Ваши фото в опасности!\nВключите ловить Snooper"
+				android:textSize="16sp"
+				android:textStyle="bold"
+				android:textColor="#FFFFFF" />
+		</LinearLayout>
+		<LinearLayout
+			android:id="@+id/linear6"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:background="#FFFFFF"
+			android:orientation="horizontal"
+			android:layout_gravity="bottom">
+			<ImageView
+				android:id="@+id/imageview11"
+				android:layout_width="125dp"
+				android:layout_height="match_parent"
+				android:src="@drawable/ad_teeth"
+				android:scaleType="fitCenter" />
+			<LinearLayout
+				android:id="@+id/linear7"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:orientation="vertical">
+				<TextView
+					android:id="@+id/textview6"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:padding="8dp"
+					android:text="Лечение зубов в СПБ бесплатно!"
+					android:textSize="12sp"
+					android:textStyle="bold"
+					android:textColor="#000000" />
+				<TextView
+					android:id="@+id/textview7"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:padding="8dp"
+					android:text="В стоматологии &quot;ЗАЛУПА ЕБАНАЯ&quot; по промокоду &quot;ГОВНО&quot; вырвем нахуй все зубы всего за 100 000 000 ₽!"
+					android:textSize="12sp"
+					android:textColor="#000000" />
+				<TextView
+					android:id="@+id/textview8"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:text="Реклама. ООО &quot;СОСИ ХУЙ&quot;, ИНН 666, СНИЛС 666, erid 666. 18+."
+					android:textSize="12sp"
+					android:textColor="#607D8B" />
+			</LinearLayout>
+		</LinearLayout>
+		<ScrollView
+			android:id="@+id/vscroll3"
+			android:layout_width="match_parent"
+			android:layout_height="match_parent">
+			<LinearLayout
+				android:id="@+id/linear12"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:orientation="vertical">
+				<LinearLayout
+					android:id="@+id/row1"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:gravity="center_horizontal"
+					android:orientation="horizontal">
+					<ImageView
+						android:id="@+id/img1"
+						android:layout_width="100dp"
+						android:layout_height="100dp"
+						android:src="@drawable/ic_image_grey"
+						android:scaleType="centerCrop" />
+					<ImageView
+						android:id="@+id/img2"
+						android:layout_width="100dp"
+						android:layout_height="100dp"
+						android:src="@drawable/ic_image_grey"
+						android:scaleType="centerCrop" />
+					<ImageView
+						android:id="@+id/img3"
+						android:layout_width="100dp"
+						android:layout_height="100dp"
+						android:src="@drawable/ic_image_grey"
+						android:scaleType="centerCrop" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/row2"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:gravity="center_horizontal"
+					android:orientation="horizontal">
+					<ImageView
+						android:id="@+id/img4"
+						android:layout_width="100dp"
+						android:layout_height="100dp"
+						android:src="@drawable/ic_image_grey"
+						android:scaleType="centerCrop" />
+					<ImageView
+						android:id="@+id/img5"
+						android:layout_width="100dp"
+						android:layout_height="100dp"
+						android:src="@drawable/ic_image_grey"
+						android:scaleType="centerCrop" />
+					<ImageView
+						android:id="@+id/img6"
+						android:layout_width="100dp"
+						android:layout_height="100dp"
+						android:src="@drawable/ic_image_grey"
+						android:scaleType="centerCrop" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/row3"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:gravity="center_horizontal"
+					android:orientation="horizontal">
+					<ImageView
+						android:id="@+id/img7"
+						android:layout_width="100dp"
+						android:layout_height="100dp"
+						android:src="@drawable/ic_image_grey"
+						android:scaleType="centerCrop" />
+					<ImageView
+						android:id="@+id/img8"
+						android:layout_width="100dp"
+						android:layout_height="100dp"
+						android:src="@drawable/ic_image_grey"
+						android:scaleType="centerCrop" />
+					<ImageView
+						android:id="@+id/img9"
+						android:layout_width="100dp"
+						android:layout_height="100dp"
+						android:src="@drawable/ic_image_grey"
+						android:scaleType="centerCrop" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/row4"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:gravity="center_horizontal"
+					android:orientation="horizontal">
+					<ImageView
+						android:id="@+id/img10"
+						android:layout_width="100dp"
+						android:layout_height="100dp"
+						android:src="@drawable/ic_image_grey"
+						android:scaleType="centerCrop" />
+					<ImageView
+						android:id="@+id/img11"
+						android:layout_width="100dp"
+						android:layout_height="100dp"
+						android:src="@drawable/ic_image_grey"
+						android:scaleType="centerCrop" />
+					<ImageView
+						android:id="@+id/img12"
+						android:layout_width="100dp"
+						android:layout_height="100dp"
+						android:src="@drawable/ic_image_grey"
+						android:scaleType="centerCrop" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/row5"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:gravity="center_horizontal"
+					android:orientation="horizontal">
+					<ImageView
+						android:id="@+id/img13"
+						android:layout_width="100dp"
+						android:layout_height="100dp"
+						android:src="@drawable/ic_image_grey"
+						android:scaleType="centerCrop" />
+					<ImageView
+						android:id="@+id/img14"
+						android:layout_width="100dp"
+						android:layout_height="100dp"
+						android:src="@drawable/ic_image_grey"
+						android:scaleType="centerCrop" />
+					<ImageView
+						android:id="@+id/img15"
+						android:layout_width="100dp"
+						android:layout_height="100dp"
+						android:src="@drawable/ic_image_grey"
+						android:scaleType="centerCrop" />
+				</LinearLayout>
+			</LinearLayout>
+		</ScrollView>
+	</LinearLayout>
+</LinearLayout>
